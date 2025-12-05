@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeletorDePeças</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+    <main>
+        <section class="pg1">
+            <h1>Bem Vindo ao Recomendador de peças!</h1>
+            <p>Essa página auxiliará você a montar um computador, e após isso te dará uma estimativa de custo e qual
+                fonte você irá precisar!</p>
+            <button class="proximo" onclick="trocar('.pg1', '.pg2')">Começar</button>
+        </section>
+
+        <section class="pg2">
+            <h1>Seletor de configuração</h1>
+            <ul class="lista1">
+                <li class="op1" onclick="selecionarItem(this, 'config')">
+                    <img src="images/configs/1.png" alt="#">
+                    <h3>Nível entrada<span class="valor">1</span></h3>
+                    <p>A620M - AMD Ryzen™ 5 7600 - 16gb de RAM <br>
+                        Ideal para usuários querendo montar um computador pelo menor custo possível. Permite jogar
+                        jogos, porém não tem muita margem. <br>Suficiente para home office</p>
+                    <h2>$</h2>
+                    <div class="watts">200</div>
+
+                </li>
+                <li class="op2" onclick="selecionarItem(this, 'config')">
+                    <img src="images/configs/2.png" alt="#">
+                    <h3>Intermediário<span class="valor">2</span></h3>
+                    <p>B650 - AMD Ryzen™ 5 9600X - 32gb de RAM <br>
+                        Ideal para usuários procurando um pouco mais de performance para jogos competitivos onde alta
+                        taxa de quadros é preferível, ou para cargas de produtividade medianas.
+                    </p>
+                    <h2>$$</h2>
+                    <div class="watts">250</div>
+                </li>
+
+                <li class="op3" onclick="selecionarItem(this, 'config')">
+                    <img src="images/configs/3.png" alt="#">
+                    <h3>High end<span class="valor">3</span></h3>
+                    <p>B850 - AMD Ryzen™ 7 9800X3D + 64gb de RAM <br> Para usuários que necessitam de alta performance
+                        em jogos. Suficiente para toda e qualquer carga doméstica.</p>
+                    <h2>$$$</h2>
+                    <div class="watts">300</div>
+                </li>
+
+                <li class="op4" onclick="selecionarItem(this, 'config')">
+                    <img src="images/configs/4.png" alt="#">
+                    <h3>Entusiasta<span class="valor">4</span></h3>
+                    <p>X870 - AMD Ryzen™ 9 9950X3D + 128gb de RAM<br>
+                        Para usuários que necessitam da maior performance que o mercado pode oferecer</p>
+                    <h2>$$$$</h2>
+                    <div class="watts">400</div>
+                </li>
+            </ul>
+            <button class="proximo" onclick="trocar('.pg2', '.pg3')">Próximo</button>
+        </section>
+
+        <section class="pg3">
+            <h1>Selecione sua placa de vídeo</h1>
+            <ul class="lista2">
+                <li class="op1" onclick="selecionarItem(this, 'gpu')">
+                    <img src="images/GPUs/4060.png" alt="#">
+                    <h3>Entrada - RTX 4060<span class="valor">2</span></h3>
+                    <p>GPUs modernas de gerações recentes, possuindo tecnologia de Ray Tracing, ótimas para resoluções
+                        1080p até 1440p</p>
+                    <h2>$$</h2>
+                    <div class="watts">200</div>
+                </li>
+
+                <li class="op2" onclick="selecionarItem(this, 'gpu')">
+                    <img src="images/GPUs/4070.png" alt="#">
+                    <h3>Entrada - RTX 4070<span class="valor">3</span></h3>
+                    <p>GPUs Intermediárias, feitas para 1440p até 2160p. Ideias para jogos de história recentes</p>
+                    <h2>$$$$</h2>
+                    <div class="watts">350</div>
+                </li>
+
+                <li class="op3" onclick="selecionarItem(this, 'gpu')">
+                    <img src="images/GPUs/4080.jpeg" alt="#">
+                    <h3>Entrada - RTX 4080<span class="valor">5</span></h3>
+                    <p>GPUs de alto nível capazes de rodar qualquer jogo atual a resolução 4k 2160p em suas maiores
+                        configurações gráficas</p>
+                    <h2>$$$$$</h2>
+                    <div class="watts">450</div>
+                </li>
+
+                <li class="op4" onclick="selecionarItem(this, 'gpu')">
+                    <img src="images/GPUs/4090.png" alt="#">
+                    <h3>Entusiasta - RTX 4090<span class="valor">7</span></h3>
+                    <p>Estas terão um custo e consumo de energia elevado, porém performance incomparável em 4k e além
+                    </p>
+                    <h2>$$$$$$$</h2>
+                    <div class="watts">600</div>
+                </li>
+            </ul>
+            <button class="proximo" onclick="trocar('.pg3', '.pg4')">Finalizar</button>
+        </section>
+
+        <section class="pg4">
+            <h1>Sua configuração final:</h1>
+
+            <ul>
+                <li class="config">
+                    <img class="img-config" src="">
+                    <span class="texto-config"></span>
+                </li>
+
+                <li class="gpu">
+                    <img class="img-gpu" src="">
+                    <span class="texto-gpu"></span>
+                </li>
+            </ul>
+
+            <h3 class="custo">O custo será <span></span></h3>
+            <h3 class="fonte">A fonte necessária será de: <span></span></h3>
+
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Renan Bitencourt Scaramella - Redes de Computadores - Desenvolvimento Web
+            <span id="dataAtual"></span>
+        </p>
+
+        <img src="images/logo_ifc.png" alt="">
+    </footer>
+
+    <script>
+        let escolhaConfig = null;
+        let escolhaGPU = null;
+
+
+        function selecionarItem(li, tipo) {
+            const custo = Number(li.querySelector(".valor").innerText);
+            const consumo = Number(li.querySelector(".watts").innerText);
+            const nome = li.querySelector("h3").childNodes[0].nodeValue.trim();
+            const imgSrc = li.querySelector("img").getAttribute("src");
+
+
+
+            // guarda na variável correta
+            if (tipo === "config") {
+                escolhaConfig = { nome, custo, consumo, imgSrc };
+            } else if (tipo === "gpu") {
+                escolhaGPU = { nome, custo, consumo, imgSrc };
+            }
+
+            const lista = li.parentNode;
+            lista.querySelectorAll("li").forEach(i => i.classList.remove("selecionado"));
+            li.classList.add("selecionado");
+
+
+        }
+
+        function trocar(atual, proxima) {
+            document.querySelector(atual).style.display = "none";
+
+            // se estiver indo pra pg4, monta o resumo
+            if (proxima === ".pg4") {
+                montarResumoFinal();
+            }
+
+            document.querySelector(proxima).style.display = "block";
+        }
+
+        function montarResumoFinal() {
+            if (!escolhaConfig || !escolhaGPU) {
+                console.warn("Faltam escolhas!");
+                return;
+            }
+
+            document.querySelector(".img-config").src = escolhaConfig.imgSrc;
+            document.querySelector(".texto-config").innerText = "Configuração: " + escolhaConfig.nome;
+
+            document.querySelector(".img-gpu").src = escolhaGPU.imgSrc;
+            document.querySelector(".texto-gpu").innerText = "GPU: " + escolhaGPU.nome;
+
+            const custoTotal = escolhaConfig.custo + escolhaGPU.custo;
+            const consumoTotal = escolhaConfig.consumo + escolhaGPU.consumo;
+
+            document.querySelector(".pg4 .custo span").innerText = classificarCusto(custoTotal);
+            document.querySelector(".pg4 .fonte span").innerText = consumoTotal + "W";
+        }
+
+        function classificarCusto(valor) {
+            if (valor <= 3) return "Baixo";
+            if (valor <= 6) return "Médio";
+            if (valor <= 8) return "Alto";
+            return "Altíssimo"; // 9, 10 ou 11
+        }
+
+
+        // insere a data de hoje no footer
+        const hoje = new Date();
+        document.getElementById("dataAtual").innerText =
+            hoje.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' });
+    </script>
+
+
+
+</body>
+
+</html>
